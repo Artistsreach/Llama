@@ -1,0 +1,5 @@
+{
+  "name": "Llama Chat PWA",
+  "description": "An offline-first Progressive Web App that runs a Llama model locally on your device for a private chat experience, powered by Transformers.js and WebGPU.",
+  "requestFramePermissions": []
+}
